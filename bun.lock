@@ -1,0 +1,18 @@
+# This file is @generated automatically, do not edit.
+# This file is a lockfile for the Bun package manager.
+# For more information, see https://bun.sh/docs/install/lockfile
+
+root = true
+bun = "1.1.0"
+
+[[package]]
+name = "react"
+version = "18.3.1"
+registry = "npm"
+
+[[package]]
+name = "react-dom"
+version = "18.3.1"
+registry = "npm"
+
+# ... other packages would be here
